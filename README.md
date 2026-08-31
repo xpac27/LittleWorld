@@ -1,3 +1,5 @@
+
+
 Little World
 ============
 
@@ -32,5 +34,4 @@ VERSION HISTORY:
 
 NOTES:
 ------
-* If the game do not compile because of some errors in the code reset the history to a stable revision (git reset --hard v0.3) then try again.
-
+* If the game does not compile because of some errors in the code reset the history to a stable revision (git reset --hard v0.3) then try again.
